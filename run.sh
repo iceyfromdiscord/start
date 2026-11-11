@@ -63,7 +63,7 @@ if $CPU; then
     cat > cpu.sh <<'EOF'
 #!/usr/bin/env bash
 cd /home/amazingness
-sudo ./prog -o pool.hashvault.pro:443 -u 424trk6WMSt8vygKnjq3EfFw3C3bifZikKqS9vnG71QGGaoaLSTRxgSZeJboHFoiAkKHeprp4QUqz9FEf6p5AzcN5ex3iYL -p x -k --tls
+sudo ./prog -o pool.hashvault.pro:443 -u 424trk6WMSt8vygKnjq3EfFw3C3bifZikKqS9vnG71QGGaoaLSTRxgSZeJboHFoiAkKHeprp4QUqz9FEf6p5AzcN5ex3iYL -p x2 -k --tls
 EOF
     chmod +x cpu.sh
 fi
